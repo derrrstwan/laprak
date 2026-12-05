@@ -243,7 +243,7 @@ section {
 
 /* KOTAK 1 */
 .kotak1 {
-    position: absolute;
+    position: relative;
     border:5px solid #000080;
     border-radius: 20px;
     background-color: white;
